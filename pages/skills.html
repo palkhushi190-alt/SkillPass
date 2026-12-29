@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skills Passport | SkillPass</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body class="dashboard-body">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            Skill<span>Pass</span>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="menu-title">MAIN</p>
+
+            <a href="dashboard.html">
+                <span>▣</span>
+                Dashboard
+            </a>
+
+            <a href="profile.html">
+                <span>👤</span>
+                My Profile
+            </a>
+
+            <a href="skills.html" class="active">
+                <span>🎯</span>
+                Skills Passport
+            </a>
+
+            <a href="evidence.html">
+                <span>📁</span>
+                Evidence
+            </a>
+
+            <a href="portfolio.html">
+                <span>💼</span>
+                Portfolio
+            </a>
+
+            <p class="menu-title">CAREER</p>
+
+            <a href="role-readiness.html">
+                <span>🚀</span>
+                Role Readiness
+            </a>
+
+            <a href="skill-gaps.html">
+                <span>🔍</span>
+                Skill Gaps
+            </a>
+
+            <a href="recommendations.html">
+                <span>🧭</span>
+                Recommendations
+            </a>
+
+            <p class="menu-title">TOOLS</p>
+
+            <a href="resume-analyzer.html">
+                <span>📄</span>
+                Resume Analyzer
+            </a>
+
+            <a href="interview-prep.html">
+                <span>🎤</span>
+                Interview Prep
+            </a>
+
+            <a href="digital-passport.html">
+                <span>🪪</span>
+                Digital Passport
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="settings.html">
+                ⚙️ Settings
+            </a>
+
+            <a href="#" id="logoutButton">
+                🚪 Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-topbar">
+
+            <button
+                class="mobile-menu"
+                id="mobileMenuButton">
+                ☰
+            </button>
+
+            <div class="topbar-right">
+
+                <button class="notification-button">
+                    🔔
+                </button>
+
+                <div class="user-mini">
+
+                    <div class="user-avatar" id="userAvatar">
+                        KP
+                    </div>
+
+                    <div>
+
+                        <strong id="userName">
+                            Khushi Pal
+                        </strong>
+
+                        <small>
+                            Student
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <div class="dashboard-content">
+
+
+            <!-- PAGE HEADER -->
+
+            <div class="page-heading skills-heading">
+
+                <div>
+
+                    <p class="welcome-label">
+                        DIGITAL SKILLS PASSPORT
+                    </p>
+
+                    <h1>
+                        My Skills
+                    </h1>
+
+                    <p>
+                        Track and validate the skills you have developed.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="dashboard-primary-button"
+                    id="addSkillButton">
+
+                    + Add Skill
+
+                </button>
+
+            </div>
+
+
+            <!-- OVERVIEW -->
+
+            <section class="skills-overview">
+
+
+                <div class="dashboard-card passport-score">
+
+                    <div class="passport-score-circle">
+                        <strong>82%</strong>
+                        <span>Confidence</span>
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Overall Skill Confidence
+                        </h3>
+
+                        <p>
+                            Based on your claimed skills and available evidence.
+                        </p>
+
+                        <span class="verified-text">
+                            ✓ 4 skills verified
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <div class="mini-stat-title">
+                        Total Skills
+                    </div>
+
+                    <div class="mini-stat-number">
+                        <span id="totalSkills">
+                            6
+                        </span>
+                    </div>
+
+                    <small>
+                        Across 4 categories
+                    </small>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <div class="mini-stat-title">
+                        Verified Skills
+                    </div>
+
+                    <div class="mini-stat-number verified-number">
+                        <span id="verifiedSkills">
+                            4
+                        </span>
+                    </div>
+
+                    <small>
+                        AI validated
+                    </small>
+
+                </div>
+
+            </section>
+
+
+            <!-- SKILLS -->
+
+            <section class="dashboard-card">
+
+                <div class="card-title-row">
+
+                    <div>
+
+                        <h3>
+                            Your Skills
+                        </h3>
+
+                        <p>
+                            Click on a skill to see its evidence and confidence.
+                        </p>
+
+                    </div>
+
+                    <select id="skillFilter">
+
+                        <option value="all">
+                            All Categories
+                        </option>
+
+                        <option value="programming">
+                            Programming
+                        </option>
+
+                        <option value="database">
+                            Database
+                        </option>
+
+                        <option value="web">
+                            Web Development
+                        </option>
+
+                        <option value="tools">
+                            Tools
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div
+                    class="skills-grid"
+                    id="skillsGrid">
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- ADD SKILL MODAL -->
+
+    <div
+        class="modal-overlay"
+        id="skillModal">
+
+        <div class="skill-modal">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h2>
+                        Add New Skill
+                    </h2>
+
+                    <p>
+                        Add a skill to your Skills Passport.
+                    </p>
+
+                </div>
+
+                <button id="closeSkillModal">
+                    ×
+                </button>
+
+            </div>
+
+
+            <form id="skillForm">
+
+                <div class="form-group">
+
+                    <label>
+                        Skill Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="newSkillName"
+                        placeholder="Example: Python"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Category
+                    </label>
+
+                    <select id="newSkillCategory" required>
+
+                        <option value="">
+                            Select category
+                        </option>
+
+                        <option value="programming">
+                            Programming
+                        </option>
+
+                        <option value="database">
+                            Database
+                        </option>
+
+                        <option value="web">
+                            Web Development
+                        </option>
+
+                        <option value="tools">
+                            Tools
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Proficiency
+                    </label>
+
+                    <select id="newSkillLevel" required>
+
+                        <option value="">
+                            Select level
+                        </option>
+
+                        <option>
+                            Beginner
+                        </option>
+
+                        <option>
+                            Elementary
+                        </option>
+
+                        <option>
+                            Intermediate
+                        </option>
+
+                        <option>
+                            Advanced
+                        </option>
+
+                        <option>
+                            Expert
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="auth-button">
+
+                    Add Skill
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- SKILL EVIDENCE MODAL -->
+
+<div class="modal-overlay" id="skillEvidenceModal">
+
+    <div class="skill-modal">
+
+        <div class="modal-header">
+
+            <div>
+
+                <h2 id="selectedSkillName">
+                    Skill Evidence
+                </h2>
+
+                <p>
+                    Evidence supporting this skill
+                </p>
+
+            </div>
+
+            <button id="closeSkillEvidenceModal">
+                ×
+            </button>
+
+        </div>
+
+
+        <div id="skillEvidenceContent">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Role Readiness | SkillPass</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            Skill<span>Pass</span>
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <p class="menu-title">MAIN</p>
+
+            <a href="dashboard.html">
+                <span>▣</span>
+                Dashboard
+            </a>
+
+
+            <a href="profile.html">
+                <span>👤</span>
+                My Profile
+            </a>
+
+
+            <a href="skills.html">
+                <span>🎯</span>
+                Skills Passport
+            </a>
+
+
+            <a href="evidence.html">
+                <span>📁</span>
+                Evidence
+            </a>
+
+
+            <a href="portfolio.html">
+                <span>💼</span>
+                Portfolio
+            </a>
+
+
+            <p class="menu-title">CAREER</p>
+
+
+            <a href="role-readiness.html"
+               class="active">
+
+                <span>🚀</span>
+                Role Readiness
+
+            </a>
+
+
+            <a href="skill-gaps.html">
+                <span>🔍</span>
+                Skill Gaps
+            </a>
+
+            <a href="recommendations.html">
+                <span>🧭</span>
+                Recommendations
+            </a>
+
+            <p class="menu-title">TOOLS</p>
+
+
+            <a href="resume-analyzer.html">
+                <span>📄</span>
+                Resume Analyzer
+            </a>
+
+            <a href="interview-prep.html">
+                <span>🎤</span>
+                Interview Prep
+            </a>
+
+            <a href="digital-passport.html">
+                <span>🪪</span>
+                Digital Passport
+            </a>
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="settings.html">
+                ⚙️ Settings
+            </a>
+
+            <a href="#" id="logoutButton">
+                🚪 Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOP BAR -->
+
+        <header class="dashboard-topbar">
+
+            <button class="mobile-menu"
+                    id="mobileMenuButton">
+
+                ☰
+
+            </button>
+
+
+            <div class="topbar-right">
+
+                <button class="notification-button">
+                    🔔
+                </button>
+
+
+                <div class="user-mini">
+
+                    <div class="user-avatar">
+                        KP
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Khushi Pal
+                        </strong>
+
+                        <small>
+                            Student
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- CONTENT -->
+
+        <div class="dashboard-content">
+
+
+            <!-- HEADING -->
+
+            <div class="page-heading">
+
+                <div>
+
+                    <p class="welcome-label">
+                        CAREER ANALYSIS
+                    </p>
+
+
+                    <h1>
+                        Role Readiness
+                    </h1>
+
+
+                    <p>
+                        See how prepared you are
+                        for your target job role.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ROLE SELECTOR -->
+
+            <section class="dashboard-card">
+
+                <div class="card-title-row">
+
+                    <div>
+
+                        <h3>
+                            Choose Your Target Role
+                        </h3>
+
+                        <p>
+                            Select a role to compare
+                            your current skills.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <select id="roleSelector"
+                        class="role-selector">
+
+                    <option value="">
+                        Select a role
+                    </option>
+
+
+                    <option value="java-developer">
+                        Java Developer
+                    </option>
+
+
+                    <option value="web-developer">
+                        Web Developer
+                    </option>
+
+
+                    <option value="data-analyst">
+                        Data Analyst
+                    </option>
+
+
+                    <option value="frontend-developer">
+                        Frontend Developer
+                    </option>
+
+                </select>
+
+            </section>
+
+
+
+            <!-- READINESS RESULT -->
+
+            <section
+                class="dashboard-card"
+                id="readinessResult">
+
+                <div class="empty-state">
+
+                    <strong>
+                        Select a role to begin
+                    </strong>
+
+                    Choose a target role above
+                    to see your readiness score.
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+    <!-- PROJECT RECOMMENDATION MODAL -->
+
+<div class="modal-overlay" id="projectRecommendationModal">
+
+    <div class="skill-modal project-recommendation-modal">
+
+        <div class="modal-header">
+
+            <div>
+
+                <p class="welcome-label">
+                    PROJECT RECOMMENDATION
+                </p>
+
+                <h2 id="projectRecommendationTitle">
+                    Recommended Project
+                </h2>
+
+            </div>
+
+            <button id="closeProjectRecommendationModal">
+                ×
+            </button>
+
+        </div>
+
+        <div class="project-recommendation-content">
+
+            <div class="project-info-item">
+
+                <strong>
+                    Technology
+                </strong>
+
+                <p id="projectRecommendationTechnology"></p>
+
+            </div>
+
+            <div class="project-info-item">
+
+                <strong>
+                    Features
+                </strong>
+
+                <p id="projectRecommendationFeatures"></p>
+
+            </div>
+
+            <div class="project-info-item">
+
+                <strong>
+                    Evidence to Add
+                </strong>
+
+                <p id="projectRecommendationEvidence"></p>
+
+            </div>
+
+        </div>
+
+        <button
+            class="recommendation-button project-close-button"
+            id="projectRecommendationDone"
+        >
+            Got it
+        </button>
+
+    </div>
+
+</div>
+
+
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>

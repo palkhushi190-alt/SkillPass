@@ -1,0 +1,388 @@
+/* ========================================
+   PROFILE PAGE
+======================================== */
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-heading h1 {
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+.page-heading > div > p:last-child {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 20px;
+}
+
+.profile-summary {
+    text-align: center;
+    height: fit-content;
+}
+
+.large-avatar {
+    width: 90px;
+    height: 90px;
+    margin: 5px auto 18px;
+    border-radius: 50%;
+    background: #635bff;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.profile-summary h2 {
+    font-size: 20px;
+}
+
+.profile-summary > p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 4px 0 15px;
+}
+
+.profile-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.profile-stat {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.profile-stat strong {
+    color: #635bff;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 18px;
+}
+
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #d9dee8;
+    border-radius: 8px;
+    padding: 13px 14px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+    font-family: inherit;
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #635bff;
+    box-shadow: 0 0 0 3px rgba(99, 91, 255, 0.1);
+}
+
+.form-section-title {
+    font-size: 15px;
+    margin: 25px 0 18px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0f4;
+}
+
+.save-button {
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+/* ========================================
+   SKILLS PAGE
+======================================== */
+
+.skills-heading {
+    margin-bottom: 25px;
+}
+
+.skills-overview {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.passport-score {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.passport-score-circle {
+    min-width: 95px;
+    height: 95px;
+    border: 8px solid #635bff;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.passport-score-circle strong {
+    font-size: 22px;
+    color: #635bff;
+}
+
+.passport-score-circle span {
+    color: #64748b;
+    font-size: 9px;
+}
+
+.passport-score h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.passport-score p {
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.verified-text {
+    color: #16a34a;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.mini-stat-title {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.mini-stat-number {
+    font-size: 35px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+.mini-stat-number span {
+    color: #635bff;
+}
+
+.verified-number span {
+    color: #16a34a;
+}
+
+.dashboard-card > small {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+
+/* SKILL CARDS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.skill-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 18px;
+    transition: 0.2s;
+}
+
+.skill-card:hover {
+    border-color: #635bff;
+    transform: translateY(-2px);
+}
+
+.skill-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.skill-card-header h3 {
+    font-size: 15px;
+}
+
+.skill-category {
+    color: #94a3b8;
+    font-size: 10px;
+    text-transform: uppercase;
+    margin: 4px 0 14px;
+}
+
+.skill-confidence {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.skill-confidence strong {
+    color: #635bff;
+}
+
+.skill-progress {
+    height: 6px;
+    background: #edf0f4;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-progress div {
+    height: 100%;
+    background: #635bff;
+    border-radius: 10px;
+}
+
+.skill-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 14px;
+}
+
+.skill-level {
+    font-size: 10px;
+    color: #64748b;
+}
+
+.skill-status {
+    font-size: 10px;
+    padding: 4px 7px;
+    border-radius: 15px;
+}
+
+.skill-verified {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.skill-unverified {
+    background: #fef3c7;
+    color: #a16207;
+}
+
+
+/* MODAL */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 20px;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+.skill-modal {
+    width: min(450px, 100%);
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.2);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    font-size: 20px;
+}
+
+.modal-header p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.modal-header button {
+    border: none;
+    background: #f1f5f9;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-overview {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .passport-score {
+        grid-column: span 2;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .passport-score {
+        grid-column: auto;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .passport-score {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Evidence Vault | SkillPass</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            Skill<span>Pass</span>
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <p class="menu-title">MAIN</p>
+
+            <a href="dashboard.html">
+                <span>▣</span>
+                Dashboard
+            </a>
+
+
+            <a href="profile.html">
+                <span>👤</span>
+                My Profile
+            </a>
+
+
+            <a href="skills.html">
+                <span>🎯</span>
+                Skills Passport
+            </a>
+
+
+            <a href="evidence.html" class="active">
+                <span>📁</span>
+                Evidence
+            </a>
+
+
+            <a href="portfolio.html">
+                <span>💼</span>
+                Portfolio
+            </a>
+
+
+            <p class="menu-title">CAREER</p>
+
+
+            <a href="role-readiness.html">
+                <span>🚀</span>
+                Role Readiness
+            </a>
+
+
+            <a href="skill-gaps.html">
+                <span>🔍</span>
+                Skill Gaps
+            </a>
+
+            <a href="recommendations.html">
+                <span>🧭</span>
+                Recommendations
+            </a>
+
+            <p class="menu-title">TOOLS</p>
+
+
+            <a href="resume-analyzer.html">
+                <span>📄</span>
+                Resume Analyzer
+            </a>
+
+            <a href="interview-prep.html">
+                <span>🎤</span>
+                Interview Prep
+            </a>
+
+            <a href="digital-passport.html">
+                <span>🪪</span>
+                Digital Passport
+            </a>
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="settings.html">
+                ⚙️ Settings
+            </a>
+
+            <a href="#" id="logoutButton">
+                🚪 Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOP BAR -->
+
+        <header class="dashboard-topbar">
+
+            <button class="mobile-menu"
+                    id="mobileMenuButton">
+
+                ☰
+
+            </button>
+
+
+            <div class="topbar-right">
+
+                <button class="notification-button">
+                    🔔
+                </button>
+
+
+                <div class="user-mini">
+
+                    <div class="user-avatar"
+                         id="userAvatar">
+
+                        KP
+
+                    </div>
+
+
+                    <div>
+
+                        <strong id="userName">
+                            Khushi Pal
+                        </strong>
+
+                        <small>
+                            Student
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- PAGE CONTENT -->
+
+        <div class="dashboard-content">
+
+
+            <!-- PAGE HEADING -->
+
+            <div class="page-heading">
+
+                <div>
+
+                    <p class="welcome-label">
+                        EVIDENCE VAULT
+                    </p>
+
+
+                    <h1>
+                        Your Evidence
+                    </h1>
+
+
+                    <p>
+                        Add projects, certificates,
+                        internships and achievements
+                        that prove your skills.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="dashboard-primary-button"
+                    id="addEvidenceButton">
+
+                    + Add Evidence
+
+                </button>
+
+            </div>
+
+
+
+            <!-- STATISTICS -->
+
+            <section class="evidence-stats">
+
+
+                <div class="dashboard-card">
+
+                    <span class="stat-label">
+                        Total Evidence
+                    </span>
+
+
+                    <strong class="stat-number"
+                            id="totalEvidence">
+
+                        0
+
+                    </strong>
+
+
+                    <small>
+                        Evidence items
+                    </small>
+
+                </div>
+
+
+
+                <div class="dashboard-card">
+
+                    <span class="stat-label">
+                        Verified
+                    </span>
+
+
+                    <strong class="stat-number verified-stat"
+                            id="verifiedEvidence">
+
+                        0
+
+                    </strong>
+
+
+                    <small>
+                        AI validated
+                    </small>
+
+                </div>
+
+
+
+                <div class="dashboard-card">
+
+                    <span class="stat-label">
+                        Skills Covered
+                    </span>
+
+
+                    <strong class="stat-number"
+                            id="skillsCovered">
+
+                        0
+
+                    </strong>
+
+
+                    <small>
+                        Skills supported
+                    </small>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- EVIDENCE LIBRARY -->
+
+            <section class="dashboard-card evidence-container">
+
+
+                <div class="evidence-toolbar">
+
+                    <div>
+
+                        <h3>
+                            Evidence Library
+                        </h3>
+
+
+                        <p>
+                            Your professional proof
+                            collected in one place.
+                        </p>
+
+                    </div>
+
+
+                    <select id="evidenceFilter">
+
+                        <option value="all">
+                            All Evidence
+                        </option>
+
+
+                        <option value="project">
+                            Projects
+                        </option>
+
+
+                        <option value="certificate">
+                            Certificates
+                        </option>
+
+
+                        <option value="internship">
+                            Internships
+                        </option>
+
+
+                        <option value="assignment">
+                            Assignments
+                        </option>
+
+
+                        <option value="achievement">
+                            Achievements
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- EVIDENCE CARDS WILL APPEAR HERE -->
+
+                <div class="evidence-grid"
+                     id="evidenceGrid">
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ADD EVIDENCE MODAL -->
+
+    <div class="modal-overlay"
+         id="evidenceModal">
+
+
+        <div class="skill-modal evidence-modal">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h2>
+                        Add Evidence
+                    </h2>
+
+
+                    <p>
+                        Add something that proves
+                        one of your skills.
+                    </p>
+
+                </div>
+
+
+                <button id="closeEvidenceModal">
+                    ×
+                </button>
+
+            </div>
+
+
+
+            <form id="evidenceForm">
+
+
+                <!-- TITLE -->
+
+                <div class="form-group">
+
+                    <label>
+                        Evidence Title
+                    </label>
+
+
+                    <input type="text"
+                           id="evidenceTitle"
+                           placeholder="Example: Online Ticket Booking System"
+                           required>
+
+                </div>
+
+
+
+                <!-- TYPE -->
+
+                <div class="form-group">
+
+                    <label>
+                        Evidence Type
+                    </label>
+
+
+                    <select id="evidenceType"
+                            required>
+
+                        <option value="">
+                            Select type
+                        </option>
+
+
+                        <option value="project">
+                            Project
+                        </option>
+
+
+                        <option value="certificate">
+                            Certificate
+                        </option>
+
+
+                        <option value="internship">
+                            Internship
+                        </option>
+
+
+                        <option value="assignment">
+                            Assignment
+                        </option>
+
+
+                        <option value="achievement">
+                            Achievement
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- SKILL -->
+
+                <div class="form-group">
+
+                    <label>
+                        Skill Demonstrated
+                    </label>
+
+
+                    <select id="evidenceSkill"
+                            required>
+
+                        <option value="">
+                            Select skill
+                        </option>
+
+
+                        <option>
+                            Java
+                        </option>
+
+
+                        <option>
+                            Python
+                        </option>
+
+
+                        <option>
+                            SQL
+                        </option>
+
+
+                        <option>
+                            HTML & CSS
+                        </option>
+
+
+                        <option>
+                            JavaScript
+                        </option>
+
+
+                        <option>
+                            Git & GitHub
+                        </option>
+
+
+                        <option>
+                            Node.js
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- DATE -->
+
+                <div class="form-group">
+
+                    <label>
+                        Completion Date
+                    </label>
+
+
+                    <input type="date"
+                           id="evidenceDate"
+                           required>
+
+                </div>
+
+
+
+                <!-- DESCRIPTION -->
+
+                <div class="form-group">
+
+                    <label>
+                        Description
+                    </label>
+
+
+                    <textarea
+                        id="evidenceDescription"
+                        rows="4"
+                        placeholder="Explain what you did and what skills you used..."
+                        required></textarea>
+
+                </div>
+
+
+
+                <!-- LINK -->
+
+                <div class="form-group">
+
+                    <label>
+                        Evidence Link
+                    </label>
+
+
+                    <input type="url"
+                           id="evidenceLink"
+                           placeholder="https://github.com/...">
+
+                </div>
+
+
+
+                <button type="submit"
+                        class="auth-button">
+
+                    Add Evidence
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>

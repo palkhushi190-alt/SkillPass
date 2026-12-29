@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | SkillPass</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-container">
+
+        <!-- Left Side -->
+
+        <div class="auth-info">
+
+            <div class="logo">
+                Skill<span>Pass</span>
+            </div>
+
+            <h1>
+                Start building your
+                <span>Skills Passport.</span>
+            </h1>
+
+            <p>
+                Create your account and turn your projects,
+                certificates and experience into a professional
+                skills profile.
+            </p>
+
+            <div class="auth-feature">
+                ✓ Track your skills
+            </div>
+
+            <div class="auth-feature">
+                ✓ Upload your evidence
+            </div>
+
+            <div class="auth-feature">
+                ✓ Check your role readiness
+            </div>
+
+            <div class="auth-feature">
+                ✓ Build your professional portfolio
+            </div>
+
+        </div>
+
+
+        <!-- Register Form -->
+
+        <div class="auth-card">
+
+            <h2>Create your account</h2>
+
+            <p class="auth-subtitle">
+                Join SkillPass and start proving your skills.
+            </p>
+
+
+            <form id="registerForm">
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a password"
+                        autocomplete="new-password"
+                        minlength="6"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        autocomplete="new-password"
+                        minlength="6"
+                        required
+                    >
+
+                </div>
+
+
+                <div id="registerMessage"></div>
+
+
+                <button
+                    type="submit"
+                    class="auth-button"
+                >
+                    Create Account
+                </button>
+
+            </form>
+
+
+            <p class="switch-auth">
+
+                Already have an account?
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </p>
+
+
+            <a href="../index.html" class="back-home">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>

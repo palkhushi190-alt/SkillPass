@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | SkillPass</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body class="dashboard-body">
+
+     <!-- =========================
+         SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            Skill<span>Pass</span>
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <p class="menu-title">
+                MAIN
+            </p>
+
+            <a href="dashboard.html" class="active">
+                <span>▣</span>
+                Dashboard
+            </a>
+
+            <a href="profile.html">
+                <span>👤</span>
+                My Profile
+            </a>
+
+            <a href="skills.html">
+                <span>🎯</span>
+                Skills Passport
+            </a>
+
+            <a href="evidence.html">
+                <span>📁</span>
+                Evidence
+            </a>
+
+            <a href="portfolio.html">
+                <span>💼</span>
+                Portfolio
+            </a>
+
+
+            <p class="menu-title">
+                CAREER
+            </p>
+
+            <a href="role-readiness.html">
+                <span>🚀</span>
+                Role Readiness
+            </a>
+
+            <a href="skill-gaps.html">
+                <span>🔍</span>
+                Skill Gaps
+            </a>
+
+            <a href="recommendations.html">
+                <span>🧭</span>
+                Recommendations
+            </a>
+
+
+            <p class="menu-title">
+                TOOLS
+            </p>
+
+            <a href="resume-analyzer.html">
+                <span>📄</span>
+                Resume Analyzer
+            </a>
+
+            <a href="interview-prep.html">
+                <span>🎤</span>
+                Interview Prep
+            </a>
+
+            <a href="digital-passport.html">
+                <span>🪪</span>
+                Digital Passport
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="settings.html">
+                ⚙️ Settings
+            </a>
+
+            <a href="#" id="logoutButton">
+                🚪 Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOPBAR -->
+
+        <header class="dashboard-topbar">
+
+            <div>
+
+                <button
+                    class="mobile-menu"
+                    id="mobileMenuButton">
+                    ☰
+                </button>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="notification-button">
+                    🔔
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="user-mini">
+
+                    <div class="user-avatar" id="userAvatar">
+                        KS
+                    </div>
+
+                    <div>
+
+                        <strong id="userName">
+                            Khushi
+                        </strong>
+
+                        <small>
+                            Student
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- DASHBOARD CONTENT -->
+
+        <div class="dashboard-content">
+
+
+            <!-- WELCOME -->
+
+            <section class="welcome-section">
+
+                <div>
+
+                    <p class="welcome-label">
+                        MY DASHBOARD
+                    </p>
+
+                    <h1>
+                        Welcome back,
+                        <span id="welcomeName">
+                            Khushi
+                        </span> 👋
+                    </h1>
+
+                    <p>
+                        Here's an overview of your skills,
+                        portfolio and career readiness.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="evidence.html"
+                    class="dashboard-primary-button">
+
+                    + Add Evidence
+
+                </a>
+
+            </section>
+
+
+
+            <!-- PROFILE COMPLETION -->
+
+            <section class="profile-completion">
+
+                <div class="profile-completion-left">
+
+                    <div class="completion-icon">
+                        👤
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Complete your profile
+                        </h3>
+
+                        <p>
+                            A complete profile improves your
+                            role matching and portfolio score.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="completion-right">
+
+                    <strong id="dashboardProfileCompletion">
+                        78%
+                    </strong>
+
+                    <div class="progress-bar">
+
+                        <div
+                            class="progress-fill"
+                            id="dashboardProfileProgress"
+                            style="width: 78%">
+                        </div>
+
+                    </div>
+
+                    <a href="#">
+                        Complete Profile →
+                    </a>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- SCORE CARDS -->
+
+            <section class="stats-grid">
+
+
+                <!-- SKILL CONFIDENCE -->
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon purple">
+                            🎯
+                        </div>
+
+                        <span class="stat-label">
+                            AI VERIFIED
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Skill Confidence
+                    </p>
+
+                    <h2 id="dashboardSkillConfidence">
+                        82%
+                    </h2>
+
+                    <div class="stat-progress">
+
+                        <div
+                            id="dashboardSkillProgress"
+                            style="width: 0%"
+                        >
+                        </div>
+
+                    </div>
+
+                    <small>
+                        ↑ 6% from last assessment
+                    </small>
+
+                </div>
+
+
+
+                <!-- PORTFOLIO -->
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon blue">
+                            💼
+                        </div>
+
+                        <span class="stat-label">
+                            PORTFOLIO
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Portfolio Strength
+                    </p>
+
+                    <h2 id="dashboardPortfolioStrength">
+                        74%
+                    </h2>
+
+                    <div class="stat-progress">
+
+                        <div
+                            id="dashboardPortfolioProgress"
+                            style="width: 74%">
+                        </div>
+
+                    </div>
+
+                    <small>
+                        3 projects analyzed
+                    </small>
+
+                </div>
+
+
+
+                <!-- ROLE READINESS -->
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon green">
+                            🚀
+                        </div>
+
+                        <span class="stat-label">
+                            TARGET ROLE
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Role Readiness
+                    </p>
+
+                    <h2 id="dashboardRoleReadiness">
+                        68%
+                    </h2>
+
+                    <div class="stat-progress">
+
+                        <div
+                            id="dashboardRoleProgress"
+                            style="width: 68%">
+                        </div>
+
+                    </div>
+
+                    <small>
+                        <span id="dashboardTargetRole">Java Developer</span>
+                    </small>
+
+                </div>
+
+
+
+                <!-- EVIDENCE -->
+
+                <div class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon orange">
+                            📁
+                        </div>
+
+                        <span class="stat-label">
+                            EVIDENCE
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Verified Evidence
+                    </p>
+
+                    <h2 id="dashboardVerifiedEvidence">
+                        0
+                    </h2>
+
+                    <div class="evidence-count">
+
+                        <span id="dashboardVerifiedCount">
+                            0 Verified
+                        </span>
+
+                        <span id="dashboardPendingCount">
+                            0 Pending
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- CHART + TARGET ROLE -->
+
+            <section class="dashboard-grid">
+
+
+                <!-- SKILLS CHART -->
+
+                <div class="dashboard-card chart-card">
+
+                    <div class="card-title-row">
+
+                        <div>
+
+                            <h3>
+                                Skill Overview
+                            </h3>
+
+                            <p>
+                                Your current skill confidence
+                            </p>
+
+                        </div>
+
+                        <select id="chartFilter">
+
+                            <option>
+                                All Skills
+                            </option>
+
+                            <option>
+                                Technical
+                            </option>
+
+                            <option>
+                                Development
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="chart-container">
+
+                        <canvas id="skillsChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TARGET ROLE -->
+
+                <div class="dashboard-card role-card">
+
+                    <div class="card-title-row">
+
+                        <div>
+
+                            <h3>
+                                Target Role
+                            </h3>
+
+                            <p>
+                                Java Developer
+                            </p>
+
+                        </div>
+
+                        <span class="role-badge">
+                            68% Match
+                        </span>
+
+                    </div>
+
+
+                    <div class="role-score">
+
+                        <div class="role-circle">
+
+                            <strong>
+                                68%
+                            </strong>
+
+                            <small>
+                                Ready
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="role-skills">
+
+                        <div>
+
+                            <span>
+                                Core Java
+                            </span>
+
+                            <strong class="skill-good">
+                                90%
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                OOP
+                            </span>
+
+                            <strong class="skill-good">
+                                85%
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                SQL
+                            </span>
+
+                            <strong class="skill-good">
+                                78%
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                REST API
+                            </span>
+
+                            <strong class="skill-warning">
+                                45%
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Spring Boot
+                            </span>
+
+                            <strong class="skill-danger">
+                                20%
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <a href="#" class="role-link">
+                        View Full Readiness Report →
+                    </a>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- LOWER GRID -->
+
+            <section class="dashboard-grid lower-grid">
+
+
+                <!-- RECENT EVIDENCE -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-title-row">
+
+                        <div>
+
+                            <h3>
+                                Recent Evidence
+                            </h3>
+
+                            <p>
+                                Your latest submissions
+                            </p>
+
+                        </div>
+
+                        <a href="#">
+                            View All
+                        </a>
+
+                    </div>
+
+
+                    <div class="evidence-list">
+
+
+                        <div class="evidence-item">
+
+                            <div class="evidence-icon">
+                                💻
+                            </div>
+
+                            <div class="evidence-info">
+
+                                <strong>
+                                    Online Ticket Booking System
+                                </strong>
+
+                                <small>
+                                    Java • JDBC • MySQL
+                                </small>
+
+                            </div>
+
+                            <span class="status verified-status">
+                                Verified
+                            </span>
+
+                        </div>
+
+
+                        <div class="evidence-item">
+
+                            <div class="evidence-icon">
+                                📜
+                            </div>
+
+                            <div class="evidence-info">
+
+                                <strong>
+                                    Java Programming Certificate
+                                </strong>
+
+                                <small>
+                                    Certificate • Coursera
+                                </small>
+
+                            </div>
+
+                            <span class="status verified-status">
+                                Verified
+                            </span>
+
+                        </div>
+
+
+                        <div class="evidence-item">
+
+                            <div class="evidence-icon">
+                                🐙
+                            </div>
+
+                            <div class="evidence-info">
+
+                                <strong>
+                                    GitHub Repository
+                                </strong>
+
+                                <small>
+                                    Java • Git • GitHub
+                                </small>
+
+                            </div>
+
+                            <span class="status pending-status">
+                                Pending
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- RECOMMENDATIONS -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-title-row">
+
+                        <div>
+
+                            <h3>
+                                Recommended Actions
+                            </h3>
+
+                            <p>
+                                Improve your readiness
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="recommendation-list">
+
+
+                        <div class="recommendation">
+
+                            <div class="recommendation-icon danger">
+                                !
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Learn Spring Boot
+                                </strong>
+
+                                <p>
+                                    Critical skill for your
+                                    target Java Developer role.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="recommendation">
+
+                            <div class="recommendation-icon warning">
+                                →
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Add REST API Project
+                                </strong>
+
+                                <p>
+                                    Strengthen your backend
+                                    development evidence.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="recommendation">
+
+                            <div class="recommendation-icon success">
+                                ✓
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Improve GitHub README
+                                </strong>
+
+                                <p>
+                                    Increase your portfolio
+                                    presentation score.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>
